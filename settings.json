@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "VIT-AP BOT",
+    "username": "VIT-APBOT",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "HSG8055-7Cwg.aternos.me",
-    "port": 56838,
+    "port": "56838",
     "version": "1.26.4",
     "try-creative": false
   },
